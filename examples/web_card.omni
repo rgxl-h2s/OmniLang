@@ -1,0 +1,10 @@
+let name = input("Your name: ");
+let hobby = input("Your hobby: ");
+
+let card = html("article", {"class": "profile"},
+    html("h1", nil, name),
+    html("p", nil, "Enjoys " + hobby)
+);
+
+print(css(".profile", {"padding": "1rem", "color": "teal"}));
+print(card);

@@ -1,0 +1,20 @@
+fn greet(name) {
+    print("Hello, " + name);
+}
+
+greet("OmniLang");
+
+let values = [1, 2, 3];
+push(values, 4);
+
+for (let i = 0; i < len(values); i = i + 1) {
+    print(values[i]);
+}
+
+let page = html("main", {"class": "card"}, [
+    html("h1", nil, "OmniLang"),
+    html("p", nil, "A language written from scratch")
+]);
+
+print(page);
+print(css(".card", {"color": "blue", "padding": "1rem"}));

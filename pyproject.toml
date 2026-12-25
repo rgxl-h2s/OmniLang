@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnilang"
+version = "0.1.0"
+description = "A small general-purpose language with HTML and CSS builders"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+omni = "omni:main"
+
+[tool.setuptools]
+py-modules = ["omni"]
