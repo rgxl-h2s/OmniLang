@@ -40,7 +40,7 @@ print("Hello, " + name);
 
 ## GitHub Pages playground and lessons
 
-The learning site is published at <https://rgxl-h2s.github.io/OmniLang/>. It has more than 100 guided lessons, runnable examples, an editable in-browser playground, and a program-input area for `input()` calls. Browser code is interpreted locally and is not sent to a server. The browser interpreter implements the teaching subset; install the Python-hosted runtime for the complete implementation.
+The learning site is configured for <https://rgxl-h2s.github.io/OmniLang/>. To publish it the first time, open the repository's **Settings → Pages** and set the build source to **GitHub Actions**. The workflow deploys future changes automatically. The site has 110 guided lessons, runnable examples, an editable in-browser playground, and a program-input area for `input()` calls. Browser code is interpreted locally and is not sent to a server. The browser interpreter implements the teaching subset; install the Python-hosted runtime for the complete implementation.
 
 GitHub Pages is deployed from the `docs/` folder by `.github/workflows/pages.yml`.
 
