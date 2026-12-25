@@ -16,7 +16,7 @@ TOKEN_RE = re.compile(
   | (?P<NUMBER>\d+(?:\.\d*)?)
   | (?P<STRING>"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')
   | (?P<IDENT>[A-Za-z_][A-Za-z0-9_]*)
-  | (?P<OP>==|!=|<=|>=|&&|\|\||[-+*/%(){}\[\],.=;:<>])
+  | (?P<OP>==|!=|<=|>=|&&|\|\||[-+*/%(){}\[\],.=;:<>!])
   ''',
     re.X,
 )
@@ -584,6 +584,8 @@ class Interpreter:
         self.globals.define("type", lambda value: "nil" if value is None else type(value).__name__)
         self.globals.define("range", range_builtin)
         self.globals.define("push", lambda items, value: (items.append(value), value)[1])
+        self.globals.define("keys", lambda mapping: list(mapping.keys()))
+        self.globals.define("values", lambda mapping: list(mapping.values()))
         self.globals.define("html", html_builtin)
         self.globals.define("css", css_builtin)
 

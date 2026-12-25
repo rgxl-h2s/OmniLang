@@ -69,6 +69,12 @@ class OmniLangTests(unittest.TestCase):
             execute("print(range(4));")
         self.assertEqual(output.getvalue(), "[0, 1, 2, 3]\n")
 
+    def test_negation_and_map_helpers(self):
+        output = io.StringIO()
+        with patch("sys.stdout", output):
+            execute('let data = {"x": 2}; print(!false); print(keys(data)); print(values(data));')
+        self.assertEqual(output.getvalue(), "True\n['x']\n[2]\n")
+
     def test_html_escapes_text_and_preserves_nested_markup(self):
         output = io.StringIO()
         with patch("sys.stdout", output):
